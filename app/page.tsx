@@ -16,11 +16,11 @@ const data = await response.json()
 
 }
   return (
-    <div style={{ backgroundColor: "#fdfdfd" }}>
-      <div className = "p-8">
+    <div style={{ backgroundColor: "#161111" }}>
+      <div className = "flex flex-1 fw-full p-8 text-white">
     
-      <h1 className="text-4xl mt-4" ><strong>Idea Validator</strong></h1>
-      <p className="text-1xl mt-4 font-serif">Is your idea great enough? Submit it and get the insights now!</p>
+      <h1 className="text-4xl  mt-4" ><strong>Idea Validator</strong></h1>
+      <p className="text-1xl mt-4 font-serif text-">Is your idea great enough? Submit it and get the insights now!</p>
       
       
       <textarea  className="mt-6 border border-black rounded p-1 block"
@@ -33,7 +33,7 @@ const data = await response.json()
            
         </textarea>
 
-      <button className="bg-black text-white mt-3 border border-black rounded p-1" onClick={handleValidate}>Validate</button>
+      <button className="bg-white text-black mt-3 border border-black rounded p-1 hover:bg-gray-500S " onClick={handleValidate}  >Validate</button>
   
           <hr className="mt-2"></hr>
 
